@@ -1,0 +1,23 @@
+# Streamlit theme: the colours and fonts of the whole app.
+# (Extra styling lives in modules/style.py.)
+[theme]
+base = "light"
+primaryColor = "#4F46E5"
+backgroundColor = "#F1F5F9"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+borderColor = "#E2E8F0"
+baseRadius = "large"
+font = "sans serif"
+
+# Dark navy sidebar
+[theme.sidebar]
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#E2E8F0"
+primaryColor = "#818CF8"
+borderColor = "#334155"
+
+[client]
+# Hides the "Deploy" button for a cleaner look.
+toolbarMode = "minimal"
